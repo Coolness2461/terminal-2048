@@ -19,6 +19,7 @@ blocks currently on the board will move as far in that direction as possible, st
 reaching the border or an unidentical block. Any two blocks will combine if:
 - The blocks share the same value (i.e. 2 and 2) and
 - The blocks “run into” each other from the board movement
+
 Blocks will then add together to create a block with a value equal to double the original value (so
 when 2 and 2 combine they make a single 4 block). When 2 blocks are combined, their sum is
 added to the total score. Each time the board is moved, a value of 2 or 4 is added to the board. If
@@ -28,9 +29,13 @@ merging blocks to create higher scores and make sure not to run out of moves.
 ## Controls
 
 w = "up"
+
 a = “left”
+
 s = “down”
+
 d = “right”
+
 q = Quit Game
 
 ## Compilation

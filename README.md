@@ -59,6 +59,3 @@ If you wish to change the spacing of the numbers:
 - Find function `print_board`
 - Change value 6 in `printf("%-6s", ".")` and `printf("%-6d", board[i][j]);` to your desired values
 
-## Author
-
-Tyler Beattie
